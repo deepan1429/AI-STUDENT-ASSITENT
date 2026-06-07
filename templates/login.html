@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<h1>Student Login</h1>
+
+<input type="text" id="user" placeholder="Username"><br><br>
+
+<input type="password" id="pass" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<h3>Demo Login IDs</h3>
+
+<p>admin / admin123</p>
+<p>student1 / student123</p>
+<p>student2 / student456</p>
+
+<script>
+function login(){
+
+ let u = document.getElementById("user").value;
+ let p = document.getElementById("pass").value;
+
+ if(
+   (u=="admin" && p=="admin123") ||
+   (u=="student1" && p=="student123") ||
+   (u=="student2" && p=="student456")
+ ){
+   document.getElementById("msg").innerHTML =
+   "Login Successful ✅";
+ }
+ else{
+   document.getElementById("msg").innerHTML =
+   "Invalid Username or Password ❌";
+ }
+}
+</script>
+
+</body>
+</html>

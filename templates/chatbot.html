@@ -1,0 +1,45 @@
+<a href="/">🏠 Home</a>
+<hr>
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Chatbot</title>
+</head>
+<body>
+
+<h1>🤖 AI Chatbot</h1>
+
+<input type="text" id="question" placeholder="Ask a question">
+<button onclick="reply()">Send</button>
+
+<p id="answer"></p>
+
+<script>
+function reply() {
+    let q = document.getElementById("question").value;
+
+    if(q.toLowerCase().includes("python")){
+        document.getElementById("answer").innerHTML =
+        "Python is a programming language.";
+    }
+else if(q.toLowerCase().includes("ai")){
+    document.getElementById("answer").innerHTML =
+    "AI means Artificial Intelligence.";
+}
+else if(q.toLowerCase().includes("ml")){
+    document.getElementById("answer").innerHTML =
+    "ML means Machine Learning.";
+}
+else if(q.toLowerCase().includes("flask")){
+    document.getElementById("answer").innerHTML =
+    "Flask is a Python web framework.";
+}
+    else{
+        document.getElementById("answer").innerHTML =
+        "Sorry, I don't know the answer.";
+    }
+}
+</script>
+
+</body>
+</html>

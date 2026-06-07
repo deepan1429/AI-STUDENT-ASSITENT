@@ -1,0 +1,47 @@
+<a href="/">🏠 Home</a>
+<hr>
+<h1>Attendance</h1>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Subject</th>
+<th>Percentage</th>
+</tr>
+
+<tr>
+<td>Python</td>
+<td>92%</td>
+</tr>
+
+<tr>
+<td>AI & ML</td>
+<td>88%</td>
+</tr>
+
+<tr>
+<td>Data Science</td>
+<td>95%</td>
+</tr>
+</table>
+</table>
+
+<h2>Attendance Calculator</h2>
+
+<input id="present" placeholder="Present Days">
+<input id="total" placeholder="Total Days">
+
+<button onclick="calc()">Calculate</button>
+
+<p id="result"></p>
+
+<script>
+function calc(){
+ let p = Number(document.getElementById("present").value);
+ let t = Number(document.getElementById("total").value);
+
+ let percent = (p/t)*100;
+
+ document.getElementById("result").innerHTML =
+ "Attendance = " + percent.toFixed(2) + "%";
+}
+</script>

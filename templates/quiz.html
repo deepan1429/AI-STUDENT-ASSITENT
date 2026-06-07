@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>📝 Quiz</h1>
+
+<p>1. Python is a?</p>
+<input type="radio" name="q1" value="Programming Language"> Programming Language<br>
+<input type="radio" name="q1" value="Game"> Game<br><br>
+
+<p>2. AI stands for?</p>
+<input type="radio" name="q2" value="Artificial Intelligence"> Artificial Intelligence<br>
+<input type="radio" name="q2" value="Automatic Internet"> Automatic Internet<br><br>
+
+<button onclick="checkQuiz()">Submit Quiz</button>
+
+<p id="result"></p>
+
+<script>
+function checkQuiz(){
+
+let score = 0;
+
+if(document.querySelector('input[name="q1"]:checked')?.value ==
+"Programming Language"){
+score++;
+}
+
+if(document.querySelector('input[name="q2"]:checked')?.value ==
+"Artificial Intelligence"){
+score++;
+}
+
+document.getElementById("result").innerHTML =
+"Your Score: " + score + "/2";
+}
+</script>
+
+</body>
+</html>
